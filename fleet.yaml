@@ -1,0 +1,8 @@
+---
+defaultNamespace: argocd
+
+helm:
+  chart: argo-cd
+  repo: https://argoproj.github.io/argo-helm
+  version: 8.5.8 
+  releaseName: argocd
